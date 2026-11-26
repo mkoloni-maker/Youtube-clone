@@ -23,4 +23,4 @@ How to Run
 
 Author
 
-Rodnywanyangu
+Rodny wanyangu
